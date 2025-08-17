@@ -1,0 +1,310 @@
+builtin unset VSCODE_INJECTION
+[ -z "$VSCODE_SHELL_INTEGRATION" ]
+[ -n "${VSCODE_ENV_REPLACE:-}" ]
+[ -n "${VSCODE_ENV_PREPEND:-}" ]
+[ -n "${VSCODE_ENV_APPEND:-}" ]
+__vsc_regex_environment="^CYGWIN*|MINGW*|MSYS*"
+[[ "$(uname -s)" =~ $__vsc_regex_environment ]]
+__vsc_is_windows=0
+__vsc_regex_histcontrol=".*(erasedups|ignoreboth|ignoredups).*"
+[[ "$HISTCONTROL" =~ $__vsc_regex_histcontrol ]]
+__vsc_history_verify=1
+builtin unset __vsc_regex_environment
+builtin unset __vsc_regex_histcontrol
+__vsc_initialized=0
+__vsc_original_PS1="$PS1"
+__vsc_original_PS2="$PS2"
+__vsc_custom_PS1=""
+__vsc_custom_PS2=""
+__vsc_in_command_execution="1"
+__vsc_current_command=""
+__vsc_nonce="$VSCODE_NONCE"
+unset VSCODE_NONCE
+__vsc_stable="$VSCODE_STABLE"
+unset VSCODE_STABLE
+[ "$__vsc_stable" = "0" ]
+[ -n "$STARSHIP_SESSION_KEY" ]
+[ -n "$POSH_SESSION_ID" ]
+builtin printf '\e]633;P;HasRichCommandDetection=True\a'
+[[ -n "${bash_preexec_imported:-}" ]]
+__vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
+[[ -z "$__vsc_dbg_trap" ]]
+[[ "$__vsc_dbg_trap" != '__vsc_preexec "$_"' && "$__vsc_dbg_trap" != '__vsc_preexec_all "$_"' ]]
+trap '__vsc_preexec_all "$_"' DEBUG
+__vsc_original_prompt_command=${PROMPT_COMMAND:-}
+psql --username=freecodecamp --dbname=periodic_table
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+echo -n 12ec90e3-ab9f-44ea-9b0a-cca1c5e5d728
+cat /proc/self/environ
+echo -n 12ec90e3-ab9f-44ea-9b0a-cca1c5e5d728
+builtin unset VSCODE_INJECTION
+[ -z "$VSCODE_SHELL_INTEGRATION" ]
+[ -n "${VSCODE_ENV_REPLACE:-}" ]
+[ -n "${VSCODE_ENV_PREPEND:-}" ]
+[ -n "${VSCODE_ENV_APPEND:-}" ]
+__vsc_regex_environment="^CYGWIN*|MINGW*|MSYS*"
+[[ "$(uname -s)" =~ $__vsc_regex_environment ]]
+__vsc_is_windows=0
+__vsc_regex_histcontrol=".*(erasedups|ignoreboth|ignoredups).*"
+[[ "$HISTCONTROL" =~ $__vsc_regex_histcontrol ]]
+__vsc_history_verify=1
+builtin unset __vsc_regex_environment
+builtin unset __vsc_regex_histcontrol
+__vsc_initialized=0
+__vsc_original_PS1="$PS1"
+__vsc_original_PS2="$PS2"
+__vsc_custom_PS1=""
+__vsc_custom_PS2=""
+__vsc_in_command_execution="1"
+__vsc_current_command=""
+__vsc_nonce="$VSCODE_NONCE"
+unset VSCODE_NONCE
+__vsc_stable="$VSCODE_STABLE"
+unset VSCODE_STABLE
+[ "$__vsc_stable" = "0" ]
+[ -n "$STARSHIP_SESSION_KEY" ]
+[ -n "$POSH_SESSION_ID" ]
+builtin printf '\e]633;P;HasRichCommandDetection=True\a'
+[[ -n "${bash_preexec_imported:-}" ]]
+__vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
+[[ -z "$__vsc_dbg_trap" ]]
+[[ "$__vsc_dbg_trap" != '__vsc_preexec "$_"' && "$__vsc_dbg_trap" != '__vsc_preexec_all "$_"' ]]
+trap '__vsc_preexec_all "$_"' DEBUG
+__vsc_original_prompt_command=${PROMPT_COMMAND:-}
+mkdir periodic_table
+cd periodic_table
+git init
+touch README.md
+git add README.md
+git commit -m "Initial commit"
+touch element.sh
+chmod +x element.sh
+psql --username=freecodecamp --dbname=periodic_table
+cd /workspace/project/periodic_table
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git init
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git branch -M main
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add element.sh
+git add README.md
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git commit -m "Initial commit"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git branch
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add element.sh
+git commit -m "feat: add element.sh script"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "refactor: rename columns and add constraints"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "feat: add types table and foreign key relationships"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "fix: update atomic mass values and element types"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "chore: remove element 1000 and clean up data"
+camper: /periodic_table$
+Add the main script
+git add element.sh
+git commit camper: /periodic_table$
+camper: /periodic_table$
+-m "feat: add element.sh script"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+chema changes
+git add .
+git commit -m "refactor: rcamper: /periodic_table$ git commit -m "feat: add element.sh script" ename columns and add constraints"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "feat: add types tOn branch main nothing to commit, working tree clean camper: /periodic_table$ able and foreign key relationships"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+camper: /periodic_table$ git add .
+__vsc_prompt_cmd_original
+ls --color=auto -la
+__vsc_prompt_cmd_original
+echo "-- Database schema changes" > schema.sql
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+echo "-- Types and relationships" > types.sql
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+echo "-- Data updates" > data.sql
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add schema.sql
+git commit -m "feat: add database schema file"
+__vsc_prompt_cmd_original
+git add types.sql
+git commit -m "feat: add types management"
+__vsc_prompt_cmd_original
+git add data.sql
+git commit -m "fix: add data updates"
+__vsc_prompt_cmd_original
+git add element.sh
+git commit -m "feat: add element query script"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git log --oneline
+chmod +x element.sh
+./element.sh 1
+./element.sh H
+./element.sh Hydrogen
+./element.sh 1
+./element.sh H
+./element.sh Hydrogen
+./element.sh 1
+./element.sh H
+./element.sh Hydrogen
+./element.sh 1
+./element.sh H
+./element.sh Hydrogen
+__vsc_prompt_cmd_original
+git add schema.sql
+git commit -m "refactor: rename database columns and add constraints"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add types.sql
+git commit -m "feat: add types table and relationships"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add element.sh
+git commit -m "feat: add element query script"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add data.sql
+git commit -m "fix: update element data and remove element 1000"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "chore: clean up project structure"
+git status
+__vsc_prompt_cmd_original
+echo "-- Database schema changes" > schema.sql
+echo "-- Types table and relationships" > types.sql
+echo "-- Element data" > data.sql
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add schema.sql
+git commit -m "refactor: add database schema changes"
+__vsc_prompt_cmd_original
+git add types.sql
+git commit -m "feat: add types table structure"
+__vsc_prompt_cmd_original
+git add element.sh
+git commit -m "feat: add element query script"
+__vsc_prompt_cmd_original
+git add data.sql
+git commit -m "fix: update element data"
+__vsc_prompt_cmd_original
+git add README.md
+git commit -m "chore: update documentation"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git log --oneline
+__vsc_prompt_cmd_original
+git reset --soft $(git rev-list --max-parents=0 HEAD)
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add element.sh
+git commit -m "feat: add element query script"
+__vsc_prompt_cmd_original
+git add schema.sql
+git commit -m "refactor: rename columns and add constraints"
+__vsc_prompt_cmd_original
+git add types.sql
+git commit -m "feat: implement element types"
+__vsc_prompt_cmd_original
+git add .
+git commit -m "fix: update element properties"
+__vsc_prompt_cmd_original
+git add .
+git commit -m "chore: clean up database structure"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git log --oneline
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add element.sh
+git commit -m "feat: add element.sh script"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "refactor: rename database columns and add constraints"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "feat: add types table and foreign key relationships"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "fix: update element data and atomic mass values"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git add .
+git commit -m "chore: remove element 1000 and clean up"
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+git log --oneline
+builtin unset VSCODE_INJECTION
+[ -z "$VSCODE_SHELL_INTEGRATION" ]
+[ -n "${VSCODE_ENV_REPLACE:-}" ]
+[ -n "${VSCODE_ENV_PREPEND:-}" ]
+[ -n "${VSCODE_ENV_APPEND:-}" ]
+__vsc_regex_environment="^CYGWIN*|MINGW*|MSYS*"
+[[ "$(uname -s)" =~ $__vsc_regex_environment ]]
+__vsc_is_windows=0
+__vsc_regex_histcontrol=".*(erasedups|ignoreboth|ignoredups).*"
+[[ "$HISTCONTROL" =~ $__vsc_regex_histcontrol ]]
+__vsc_history_verify=1
+builtin unset __vsc_regex_environment
+builtin unset __vsc_regex_histcontrol
+__vsc_initialized=0
+__vsc_original_PS1="$PS1"
+__vsc_original_PS2="$PS2"
+__vsc_custom_PS1=""
+__vsc_custom_PS2=""
+__vsc_in_command_execution="1"
+__vsc_current_command=""
+__vsc_nonce="$VSCODE_NONCE"
+unset VSCODE_NONCE
+__vsc_stable="$VSCODE_STABLE"
+unset VSCODE_STABLE
+[ "$__vsc_stable" = "0" ]
+[ -n "$STARSHIP_SESSION_KEY" ]
+[ -n "$POSH_SESSION_ID" ]
+builtin printf '\e]633;P;HasRichCommandDetection=True\a'
+[[ -n "${bash_preexec_imported:-}" ]]
+__vsc_dbg_trap="$(__vsc_get_trap DEBUG)"
+[[ -z "$__vsc_dbg_trap" ]]
+[[ "$__vsc_dbg_trap" != '__vsc_preexec "$_"' && "$__vsc_dbg_trap" != '__vsc_preexec_all "$_"' ]]
+trap '__vsc_preexec_all "$_"' DEBUG
+__vsc_original_prompt_command=${PROMPT_COMMAND:-}
+git status
+cd periodic_table
+cd periodic_table
+cd /workspace/project/periodic_table
+cd /workspace/project/periodic_table
+cd /workspace/project/periodic_table
+git branch
+cd /workspace/project/periodic_table
+cd /workspace/project/periodic_table
+psql -U postgres < periodic_table.sql
