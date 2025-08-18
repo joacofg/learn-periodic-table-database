@@ -308,3 +308,4 @@ git branch
 cd /workspace/project/periodic_table
 cd /workspace/project/periodic_table
 psql -U postgres < periodic_table.sql
+pg_dump -cC --inserts -U freecodecamp periodic_table > periodic_table.sql
